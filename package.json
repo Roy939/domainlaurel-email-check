@@ -1,0 +1,29 @@
+{
+  "author": "Roy Thompson, The R Thompson Group Inc",
+  "bin": {
+    "domainlaurel-email-check": "bin/domainlaurel-email-check.js"
+  },
+  "description": "Can a scammer send email pretending to be your business? Free CLI that grades a domain's email-spoofing protection (SPF, DMARC, DKIM, MX) from public DNS only. Full free scan: https://domainlaurel.com",
+  "engines": {
+    "node": ">=18"
+  },
+  "homepage": "https://domainlaurel.com",
+  "keywords": [
+    "dmarc",
+    "spf",
+    "dkim",
+    "email-security",
+    "spoofing",
+    "phishing",
+    "dns",
+    "domain-security",
+    "agent-skill"
+  ],
+  "license": "MIT",
+  "main": "bin/domainlaurel-email-check.js",
+  "name": "domainlaurel-email-check",
+  "scripts": {
+    "test": "node --test test/check.test.js"
+  },
+  "version": "1.0.0"
+}
